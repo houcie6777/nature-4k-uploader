@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>nature-4k-uploader</title></head>
+<body>
+<h1>nature-4k-uploader</h1>
+<p>Nature 4K YouTube uploader - OAuth / GitHub Pages.</p>
+<p id="out"></p>
+<script>
+const p=new URLSearchParams(location.search);
+const code=p.get('code');
+if(code){document.getElementById('out').textContent='Authorization code: '+code;}
+</script>
+</body>
+</html>
